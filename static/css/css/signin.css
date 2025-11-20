@@ -1,0 +1,63 @@
+/* -------------------------------------- */
+/* 必須のベーススタイル */
+/* -------------------------------------- */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  /* フォームを垂直中央に配置し、背景色を設定 */
+  display: flex;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-color: #f5f5f5;
+}
+
+/* -------------------------------------- */
+/* フォームのカスタムスタイル (統合済み) */
+/* -------------------------------------- */
+.form-signin {
+  /* フォームの幅を550pxに設定（現在の希望サイズ）*/
+  width: 100%;
+  max-width: 550px; 
+  padding: 15px;
+  margin: auto; /* 中央寄せ */
+}
+
+/* ロゴ画像のスタイル */
+.form-signin img {
+  width: 150px; /* ロゴの幅を指定 (必要に応じて調整) */
+  height: auto;
+}
+
+/* -------------------------------------- */
+/* フォームコントロールの微調整 */
+/* -------------------------------------- */
+.form-signin .checkbox {
+  font-weight: 400;
+}
+
+/* フォーム入力フィールドの角丸処理 */
+/* ユーザー名/メールアドレス入力 (上側のフィールド) */
+.form-signin input[type="text"], 
+.form-signin input[type="email"] {
+  /* 下側の角を直角にする */
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+/* パスワード入力 (下側のフィールド) */
+.form-signin input[type="password"] {
+  /* 上側の角を直角にする */
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* 以下は、もしform-floatingを使うなら有効だが、現在のHTMLでは無効 */
+.form-signin .form-floating:focus-within {
+  z-index: 2;
+}

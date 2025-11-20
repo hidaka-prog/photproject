@@ -30,4 +30,12 @@ urlpatterns = [
          name='photo_delete'
         ),
 
+
+     path('contact/',
+          views.ContactView.as_view(),
+          name='contact'
+          ),
+
 ]
+
+

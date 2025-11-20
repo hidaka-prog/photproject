@@ -137,5 +137,4 @@ EMAIL_USE_TLS = True
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
-
-MEDEA_URL = '/media/'
+MEDIA_URL = '/media/'
